@@ -1,29 +1,29 @@
-# Episode 1: Why are some countries rich and others poor?
+# Dhaqaale Lab – Season 1: Economic Growth
 
-**Qaybta 1aad: Maxay waddamada qaar u yihiin hodan, qaarna faqiir?**
+**Dhaqaale Lab** is a Somali-language YouTube channel that teaches development economics and graduate macroeconomics with real data. Season 1 follows Daron Acemoglu, *Introduction to Modern Economic Growth*. Each episode has about 20 minutes of concepts and about 10 minutes of Stata lab.
 
-📺 Watch the video: [Why are some countries rich and others poor?](https://youtu.be/Ylmb3audaL4)
+📺 YouTube: [@DhaqaaleLab](https://www.youtube.com/@DhaqaaleLab)
 
-## Files
+## Episodes
 
-| Folder | What is inside |
-|--------|----------------|
-| `dofiles/ep01_income_differences.do` | Main lab: income gaps across countries, Figures 1–5 (Penn World Table) |
-| `dofiles/ep01_somalia_data.do` | Extra: Somalia vs its neighbours, Figure 6 (World Bank data, needs internet) |
-| `figures/` | The figures used in the video |
-| `slides/` | Lecture slides (PDF) |
-| `data/` | Put the data files here (see below) |
+| # | Topic | Video | Materials |
+|---|-------|-------|-----------|
+| 1 | Why are some countries rich and others poor? | [Watch](https://youtu.be/Ylmb3audaL4) | [ep01](ep01) |
 
-## Data you need
+## How to use / Sida loo isticmaalo
 
-1. Go to https://www.rug.nl/ggdc/productivity/pwt/ and download **PWT 11.0 in Stata format**.
-2. Save it in the `data` folder with the name `pwt110.dta`.
-3. The Somalia do-file downloads World Bank data by itself (internet needed).
+1. Click **Code → Download ZIP** and unzip it on your computer.
+2. Open an episode folder (e.g. `ep01`) and read its README for the data you need.
+3. Open the do-file in Stata, change the `cd` line to your own folder, and run it.
 
-## Run
+You need **Stata 14 or newer**.
 
-1. Open `dofiles/ep01_income_differences.do` in Stata.
-2. Change the `cd` line to your own `ep01` folder.
-3. Run the whole file. Figures are saved in `figures/`.
+## Data sources
 
-Each block of the do-file has a short note saying what it does and what result to expect.
+- Penn World Table 11.0 – Feenstra, Inklaar & Timmer (2015), *American Economic Review* 105(10). https://www.rug.nl/ggdc/productivity/pwt/
+- World Bank, World Development Indicators (downloaded in Stata with `wbopendata`).
+
+
+## License
+
+Code: MIT License. Slides and figures: free to use for teaching with credit to Dhaqaale Lab.
