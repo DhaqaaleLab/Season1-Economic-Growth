@@ -2,6 +2,8 @@
 
 **Qaybta 1aad: Maxay waddamada qaar u yihiin hodan, qaarna faqiir?**
 
+📺 Watch the video: [Why are some countries rich and others poor?](https://youtu.be/Ylmb3audaL4)
+
 ## Files
 
 | Folder | What is inside |
