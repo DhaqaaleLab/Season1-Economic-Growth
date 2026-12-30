@@ -2,7 +2,7 @@
 
 **Qaybta 2aad: Cabbirka kobaca – awoodda isku-darka (compounding)**
 
-📺 📺 Video: https://youtu.be/937Mkj1VrPI
+📺 Video: https://youtu.be/937Mkj1VrPI
 
 ## Files
 
