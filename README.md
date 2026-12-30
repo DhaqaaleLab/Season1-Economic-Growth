@@ -9,6 +9,7 @@
 | # | Topic | Video | Materials |
 |---|-------|-------|-----------|
 | 1 | Why are some countries rich and others poor? | [Watch](https://youtu.be/Ylmb3audaL4) | [ep01](ep01) |
+| 2 | Measuring growth: the power of compounding | [Watch](https://youtu.be/937Mkj1VrPI) | [ep02](ep02) |
 
 ## How to use / Sida loo isticmaalo
 
